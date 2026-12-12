@@ -17,9 +17,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=beatrizsouto3&layout=compact&hide_border=true&title_color=416b44&text_color=c9d1d9&bg_color=0d1117" width="800"/>
   <br>
   <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=beatrizsouto3&theme=dark" height="195"/>
-  <br>
-  <br>
 </div>
 
 
